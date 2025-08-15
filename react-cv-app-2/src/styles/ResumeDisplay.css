@@ -1,0 +1,80 @@
+.resume-display {
+  text-align: left;
+  /* Standard US Letter paper aspect ratio (8.5" x 11") */
+  width: 8.5in;
+  min-height: 11in;
+  max-width: 8.5in;
+  margin: 0 auto;
+  padding: 1in; /* Standard 1-inch margins */
+  background: #fff;
+  border-radius: 0; /* Remove border radius for paper look */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); /* Paper shadow effect */
+  color: #000;
+  font-size: 12pt; /* Standard resume font size */
+  line-height: 1.4;
+  box-sizing: border-box;
+
+  /* Ensure it scales down on smaller screens */
+  transform-origin: top center;
+}
+
+/* Responsive scaling for smaller screens */
+@media (max-width: 1024px) {
+  .resume-display {
+    transform: scale(0.8);
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .resume-display {
+    transform: scale(0.6);
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .resume-display {
+    transform: scale(0.5);
+    margin: 0 auto;
+  }
+}
+
+.general.section {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid #333;
+  padding-bottom: 1rem;
+}
+
+.general.section p {
+  margin: 0.25rem 0;
+  font-size: 14pt;
+}
+
+.resume-display h3 {
+  text-align: left;
+  border-bottom: 1px solid #333;
+  padding-bottom: 0.25rem;
+  margin-bottom: 0.75rem;
+  margin-top: 1.5rem;
+  font-size: 14pt;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.resume-display p {
+  font-size: 12pt;
+  margin: 0.25rem 0;
+}
+
+/* Add spacing between education/job entries */
+.resume-display > div > div {
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+}
+
+.resume-display > div > div:not(:last-child) {
+  border-bottom: 1px dotted #ccc;
+}

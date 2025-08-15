@@ -1,0 +1,48 @@
+.forms {
+  background-color: rgb(204, 239, 227);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin: 20px 0;
+  width: 100%;
+  box-sizing: border-box; /* Ensure padding is included in width */
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.button-container {
+  display: flex;
+  justify-content: space-around;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+button {
+  background-color: #ffffff;
+  color: #000000;
+  border: none;
+  border-radius: 5px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+
+  width: fit-content;
+  align-self: flex-start; /* Align button to the start of the form */
+}
+
+.form-action {
+  display: flex;
+  justify-content: space-around;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.form-action button {
+  margin-right: 0.5rem;
+
+  border: 3px solid rgb(8, 24, 19);
+}

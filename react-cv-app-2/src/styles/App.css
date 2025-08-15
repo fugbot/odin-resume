@@ -1,0 +1,23 @@
+#root {
+  max-width: 1400px; /* Increase to accommodate paper size */
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.app-container {
+  display: flex;
+  align-items: flex-start;
+  gap: 2rem;
+}
+
+.form-container {
+  flex: 1;
+  min-width: 300px;
+  max-width: 500px;
+}
+
+.display-container {
+  flex: 0 0 auto; /* Don't grow/shrink, use natural size */
+  display: flex;
+  justify-content: center;
+}
